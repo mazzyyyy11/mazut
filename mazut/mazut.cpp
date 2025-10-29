@@ -117,6 +117,7 @@ int main()
     int usercount;
     int wallet = 600;
 
+
     while (true) {
 
         for (int f = 0; f < size(a); f++) {
